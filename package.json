@@ -1,0 +1,11 @@
+{
+  "name": "iot-app-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter Client dev\" \"pnpm --filter Server start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
